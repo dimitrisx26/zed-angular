@@ -15,4 +15,4 @@ command = { extension = true }
 
 [grammars.angular]
 repository = "https://github.com/dimitrisx26/tree-sitter-angular"
-commit = "26892ccc3b75de196002b75a29d2a6a464ec86c0"
+commit = "792eea9f32f1abb8e19dcd8f617678e71a5f9891"
