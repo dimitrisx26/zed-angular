@@ -1,5 +1,13 @@
 # Zed Angular Extension
 
+> **About this fork:** a fork of [nathansbradshaw/zed-angular](https://github.com/nathansbradshaw/zed-angular) with template highlighting fixes:
+>
+> - `highlights.scm` rewritten to use only capture names Zed themes support; component tags use `@tag.component`.
+> - Grammar pinned to [dimitrisx26/tree-sitter-angular](https://github.com/dimitrisx26/tree-sitter-angular), which fixes unary minus (`-1`), `obj?.['key']`, bracket assignment, pipes in call arguments, ternaries in arrays, expressions in `track`, bare `&` in text and single-quoted bindings.
+> - Bracket pairs for template expressions and control-flow blocks, `style="..."` and comment injections, control-flow blocks in the outline, and hyphenated words kept whole in completion.
+>
+> Install it as a dev extension: run `zed: install dev extension` and pick this folder.
+
 ## Overview
 
 **Note: This project is currently a work in progress. Expect potential bugs or issues.**

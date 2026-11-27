@@ -1,9 +1,13 @@
 name = "Angular"
 grammar = "angular"
 path_suffixes = ["component.html", "ng.html"]
-block_comment = ["<!-- ", " -->"]
+block_comment = { start = "<!--", prefix = "", end = "-->", tab_size = 0 }
+wrap_characters = { start_prefix = "<", start_suffix = ">", end_prefix = "</", end_suffix = ">" }
 autoclose_before = ";:.,=}])>\"'"
 prettier_parser_name = "angular"
+
+# Keep hyphenated words (CSS classes, component selectors) together when completing.
+completion_query_characters = ["-"]
 
 scope_opt_in_language_servers = ["tailwindcss-language-server"]
 
